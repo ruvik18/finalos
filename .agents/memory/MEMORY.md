@@ -1,0 +1,2 @@
+- [CounselIQ PP Neue Montreal tabular-nums](counseliq-font-tracking.md) — OTF tabular figures cause digit gaps; use tracking-widest/tracking-normal instead of tabular-nums on stats strips and marquees.
+- [CounselIQ JSON data path](counseliq-data-path.md) — API server bundles to dist/index.mjs; JSON files stay in src/data/; loader resolves via resolve(__dirname, '../src/data').

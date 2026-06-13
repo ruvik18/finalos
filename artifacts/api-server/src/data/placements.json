@@ -1,0 +1,337 @@
+{
+  "iit-guwahati": {
+    "collegeId": "iit-guwahati",
+    "year": 2025,
+    "totalOffers": 891,
+    "companiesRegistered": 260,
+    "companiesOffered": 260,
+    "internationalOffers": 20,
+    "placementPercent": 62,
+    "avgPackageLPA": 25.21,
+    "medianPackageLPA": 19.48,
+    "peakPackageCR": 1.25,
+    "mbdPlacedPercent": 92.86,
+    "topRecruiters": ["Google", "Apple", "Microsoft", "Amazon", "Qualcomm", "Uber", "JP Morgan Chase", "Goldman Sachs", "Schlumberger", "DE Shaw", "Deutsche Bank", "HSBC", "Nomura", "Airbus", "Accenture", "Deloitte", "Adobe", "Samsung", "Nvidia", "Oracle", "Flipkart", "Capgemini", "GAIL", "IOCL", "BPCL", "NTPC", "DRDO", "HAL", "BEL", "L&T", "Bosch", "Hero Moto Corp"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 5, "percentage": 48 },
+      { "sector": "Finance / Banking", "firms": 1, "percentage": 18 },
+      { "sector": "Core / Manufacturing", "firms": 3, "percentage": 22 },
+      { "sector": "Consulting", "firms": 2, "percentage": 8 },
+      { "sector": "Other", "firms": 4, "percentage": 4 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 18.4, "peakPackageCR": 0.85, "totalOffers": 620, "placementPercent": 58 },
+      { "year": 2022, "avgPackageLPA": 20.8, "peakPackageCR": 1.00, "totalOffers": 720, "placementPercent": 60 },
+      { "year": 2023, "avgPackageLPA": 22.5, "peakPackageCR": 1.10, "totalOffers": 780, "placementPercent": 61 },
+      { "year": 2024, "avgPackageLPA": 24.1, "peakPackageCR": 1.18, "totalOffers": 840, "placementPercent": 62 },
+      { "year": 2025, "avgPackageLPA": 25.21, "peakPackageCR": 1.25, "totalOffers": 891, "placementPercent": 62 }
+    ]
+  },
+  "iit-bhu-varanasi": {
+    "collegeId": "iit-bhu-varanasi",
+    "year": 2025,
+    "totalOffers": 754,
+    "companiesRegistered": 210,
+    "companiesOffered": 205,
+    "internationalOffers": 14,
+    "placementPercent": 68,
+    "avgPackageLPA": 20.0,
+    "medianPackageLPA": 14.8,
+    "peakPackageCR": 1.60,
+    "mbdPlacedPercent": 88.0,
+    "topRecruiters": ["Google", "Microsoft", "Amazon", "Flipkart", "Samsung", "Intel", "Adobe", "Goldman Sachs", "Nomura", "HSBC", "L&T", "BHEL", "SAIL", "ONGC", "GAIL", "DRDO", "HAL"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 6, "percentage": 42 },
+      { "sector": "Finance / Banking", "firms": 2, "percentage": 15 },
+      { "sector": "Core / Manufacturing", "firms": 5, "percentage": 30 },
+      { "sector": "Consulting", "firms": 1, "percentage": 8 },
+      { "sector": "Other", "firms": 2, "percentage": 5 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 14.2, "peakPackageCR": 0.95, "totalOffers": 580, "placementPercent": 62 },
+      { "year": 2022, "avgPackageLPA": 16.5, "peakPackageCR": 1.20, "totalOffers": 640, "placementPercent": 65 },
+      { "year": 2023, "avgPackageLPA": 18.0, "peakPackageCR": 1.35, "totalOffers": 700, "placementPercent": 67 },
+      { "year": 2024, "avgPackageLPA": 19.2, "peakPackageCR": 1.50, "totalOffers": 720, "placementPercent": 68 },
+      { "year": 2025, "avgPackageLPA": 20.0, "peakPackageCR": 1.60, "totalOffers": 754, "placementPercent": 68 }
+    ]
+  },
+  "nit-trichy": {
+    "collegeId": "nit-trichy",
+    "year": 2025,
+    "totalOffers": 1245,
+    "companiesRegistered": 320,
+    "companiesOffered": 310,
+    "internationalOffers": 28,
+    "placementPercent": 88,
+    "avgPackageLPA": 17.0,
+    "medianPackageLPA": 12.5,
+    "peakPackageCR": 1.40,
+    "mbdPlacedPercent": 95.0,
+    "topRecruiters": ["Google", "Amazon", "Microsoft", "Qualcomm", "Samsung", "TCS", "Infosys", "Wipro", "Goldman Sachs", "Morgan Stanley", "JP Morgan", "Deloitte", "Accenture", "ISRO", "DRDO", "L&T"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 8, "percentage": 52 },
+      { "sector": "Finance / Banking", "firms": 3, "percentage": 18 },
+      { "sector": "Core / Manufacturing", "firms": 4, "percentage": 20 },
+      { "sector": "Consulting", "firms": 2, "percentage": 7 },
+      { "sector": "Other", "firms": 1, "percentage": 3 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 12.0, "peakPackageCR": 0.90, "totalOffers": 950, "placementPercent": 84 },
+      { "year": 2022, "avgPackageLPA": 13.5, "peakPackageCR": 1.00, "totalOffers": 1050, "placementPercent": 85 },
+      { "year": 2023, "avgPackageLPA": 15.0, "peakPackageCR": 1.20, "totalOffers": 1120, "placementPercent": 86 },
+      { "year": 2024, "avgPackageLPA": 16.2, "peakPackageCR": 1.30, "totalOffers": 1190, "placementPercent": 87 },
+      { "year": 2025, "avgPackageLPA": 17.0, "peakPackageCR": 1.40, "totalOffers": 1245, "placementPercent": 88 }
+    ]
+  },
+  "iit-bombay": {
+    "collegeId": "iit-bombay",
+    "year": 2025,
+    "totalOffers": 1420,
+    "companiesRegistered": 480,
+    "companiesOffered": 470,
+    "internationalOffers": 62,
+    "placementPercent": 78,
+    "avgPackageLPA": 35.8,
+    "medianPackageLPA": 22.5,
+    "peakPackageCR": 3.80,
+    "mbdPlacedPercent": 96.0,
+    "topRecruiters": ["Google", "Apple", "Meta", "Netflix", "Stripe", "Uber", "Microsoft", "Amazon", "Goldman Sachs", "McKinsey", "BCG", "Bain", "D.E. Shaw", "Citadel", "Two Sigma", "Jane Street", "Optiver"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 12, "percentage": 55 },
+      { "sector": "Finance / Banking", "firms": 5, "percentage": 22 },
+      { "sector": "Consulting", "firms": 3, "percentage": 14 },
+      { "sector": "Core / Manufacturing", "firms": 2, "percentage": 6 },
+      { "sector": "Other", "firms": 1, "percentage": 3 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 24.5, "peakPackageCR": 2.80, "totalOffers": 1100, "placementPercent": 72 },
+      { "year": 2022, "avgPackageLPA": 28.0, "peakPackageCR": 3.00, "totalOffers": 1200, "placementPercent": 74 },
+      { "year": 2023, "avgPackageLPA": 31.0, "peakPackageCR": 3.40, "totalOffers": 1300, "placementPercent": 76 },
+      { "year": 2024, "avgPackageLPA": 33.5, "peakPackageCR": 3.60, "totalOffers": 1380, "placementPercent": 77 },
+      { "year": 2025, "avgPackageLPA": 35.8, "peakPackageCR": 3.80, "totalOffers": 1420, "placementPercent": 78 }
+    ]
+  },
+  "iit-delhi": {
+    "collegeId": "iit-delhi",
+    "year": 2025,
+    "totalOffers": 1280,
+    "companiesRegistered": 420,
+    "companiesOffered": 415,
+    "internationalOffers": 55,
+    "placementPercent": 76,
+    "avgPackageLPA": 32.4,
+    "medianPackageLPA": 20.8,
+    "peakPackageCR": 3.20,
+    "mbdPlacedPercent": 94.0,
+    "topRecruiters": ["Google", "Microsoft", "Goldman Sachs", "McKinsey", "BCG", "Bain", "Amazon", "Meta", "Uber", "Qualcomm", "Samsung", "Intel", "D.E. Shaw", "Nomura", "Morgan Stanley"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 10, "percentage": 50 },
+      { "sector": "Finance / Banking", "firms": 4, "percentage": 20 },
+      { "sector": "Consulting", "firms": 4, "percentage": 18 },
+      { "sector": "Core / Manufacturing", "firms": 2, "percentage": 8 },
+      { "sector": "Other", "firms": 1, "percentage": 4 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 22.0, "peakPackageCR": 2.50, "totalOffers": 1000, "placementPercent": 70 },
+      { "year": 2022, "avgPackageLPA": 26.0, "peakPackageCR": 2.80, "totalOffers": 1100, "placementPercent": 72 },
+      { "year": 2023, "avgPackageLPA": 29.0, "peakPackageCR": 3.00, "totalOffers": 1180, "placementPercent": 74 },
+      { "year": 2024, "avgPackageLPA": 31.0, "peakPackageCR": 3.10, "totalOffers": 1240, "placementPercent": 75 },
+      { "year": 2025, "avgPackageLPA": 32.4, "peakPackageCR": 3.20, "totalOffers": 1280, "placementPercent": 76 }
+    ]
+  },
+  "iit-madras": {
+    "collegeId": "iit-madras",
+    "year": 2025,
+    "totalOffers": 1380,
+    "companiesRegistered": 450,
+    "companiesOffered": 440,
+    "internationalOffers": 58,
+    "placementPercent": 74,
+    "avgPackageLPA": 30.2,
+    "medianPackageLPA": 21.0,
+    "peakPackageCR": 2.90,
+    "mbdPlacedPercent": 93.0,
+    "topRecruiters": ["Google", "Apple", "Qualcomm", "Texas Instruments", "Intel", "Nvidia", "Microsoft", "Amazon", "Goldman Sachs", "Morgan Stanley", "D.E. Shaw", "Two Sigma", "Schlumberger", "ISRO"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 11, "percentage": 52 },
+      { "sector": "Finance / Banking", "firms": 4, "percentage": 20 },
+      { "sector": "Core / Manufacturing", "firms": 3, "percentage": 15 },
+      { "sector": "Consulting", "firms": 3, "percentage": 10 },
+      { "sector": "Other", "firms": 1, "percentage": 3 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 21.0, "peakPackageCR": 2.20, "totalOffers": 1050, "placementPercent": 70 },
+      { "year": 2022, "avgPackageLPA": 24.5, "peakPackageCR": 2.50, "totalOffers": 1150, "placementPercent": 72 },
+      { "year": 2023, "avgPackageLPA": 27.0, "peakPackageCR": 2.70, "totalOffers": 1250, "placementPercent": 73 },
+      { "year": 2024, "avgPackageLPA": 28.8, "peakPackageCR": 2.80, "totalOffers": 1320, "placementPercent": 74 },
+      { "year": 2025, "avgPackageLPA": 30.2, "peakPackageCR": 2.90, "totalOffers": 1380, "placementPercent": 74 }
+    ]
+  },
+  "nit-surathkal": {
+    "collegeId": "nit-surathkal",
+    "year": 2025,
+    "totalOffers": 980,
+    "companiesRegistered": 240,
+    "companiesOffered": 238,
+    "internationalOffers": 18,
+    "placementPercent": 85,
+    "avgPackageLPA": 20.0,
+    "medianPackageLPA": 13.2,
+    "peakPackageCR": 1.00,
+    "mbdPlacedPercent": 91.0,
+    "topRecruiters": ["Google", "Amazon", "Microsoft", "Flipkart", "Cisco", "Qualcomm", "TCS", "Infosys", "Goldman Sachs", "Deutsche Bank", "L&T", "ISRO", "DRDO"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 7, "percentage": 50 },
+      { "sector": "Finance / Banking", "firms": 2, "percentage": 15 },
+      { "sector": "Core / Manufacturing", "firms": 4, "percentage": 25 },
+      { "sector": "Consulting", "firms": 1, "percentage": 6 },
+      { "sector": "Other", "firms": 1, "percentage": 4 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 13.5, "peakPackageCR": 0.70, "totalOffers": 750, "placementPercent": 80 },
+      { "year": 2022, "avgPackageLPA": 15.8, "peakPackageCR": 0.80, "totalOffers": 820, "placementPercent": 82 },
+      { "year": 2023, "avgPackageLPA": 17.5, "peakPackageCR": 0.88, "totalOffers": 880, "placementPercent": 83 },
+      { "year": 2024, "avgPackageLPA": 18.8, "peakPackageCR": 0.95, "totalOffers": 940, "placementPercent": 84 },
+      { "year": 2025, "avgPackageLPA": 20.0, "peakPackageCR": 1.00, "totalOffers": 980, "placementPercent": 85 }
+    ]
+  },
+  "nit-warangal": {
+    "collegeId": "nit-warangal",
+    "year": 2025,
+    "totalOffers": 1180,
+    "companiesRegistered": 280,
+    "companiesOffered": 275,
+    "internationalOffers": 22,
+    "placementPercent": 82,
+    "avgPackageLPA": 17.0,
+    "medianPackageLPA": 12.0,
+    "peakPackageCR": 0.98,
+    "mbdPlacedPercent": 90.0,
+    "topRecruiters": ["Google", "Microsoft", "Amazon", "Samsung", "Qualcomm", "TCS", "Infosys", "Wipro", "Capgemini", "Goldman Sachs", "HSBC", "L&T", "DRDO", "ISRO"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 7, "percentage": 48 },
+      { "sector": "Finance / Banking", "firms": 2, "percentage": 16 },
+      { "sector": "Core / Manufacturing", "firms": 4, "percentage": 26 },
+      { "sector": "Consulting", "firms": 1, "percentage": 7 },
+      { "sector": "Other", "firms": 1, "percentage": 3 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 11.5, "peakPackageCR": 0.68, "totalOffers": 920, "placementPercent": 78 },
+      { "year": 2022, "avgPackageLPA": 13.0, "peakPackageCR": 0.78, "totalOffers": 1000, "placementPercent": 79 },
+      { "year": 2023, "avgPackageLPA": 14.8, "peakPackageCR": 0.85, "totalOffers": 1080, "placementPercent": 80 },
+      { "year": 2024, "avgPackageLPA": 16.0, "peakPackageCR": 0.92, "totalOffers": 1130, "placementPercent": 81 },
+      { "year": 2025, "avgPackageLPA": 17.0, "peakPackageCR": 0.98, "totalOffers": 1180, "placementPercent": 82 }
+    ]
+  },
+  "iiit-hyderabad": {
+    "collegeId": "iiit-hyderabad",
+    "year": 2025,
+    "totalOffers": 620,
+    "companiesRegistered": 180,
+    "companiesOffered": 178,
+    "internationalOffers": 35,
+    "placementPercent": 92,
+    "avgPackageLPA": 28.4,
+    "medianPackageLPA": 20.0,
+    "peakPackageCR": 2.10,
+    "mbdPlacedPercent": 97.0,
+    "topRecruiters": ["Google", "Apple", "Meta", "Amazon", "Microsoft", "Nvidia", "Qualcomm", "Adobe", "Samsung Research", "Goldman Sachs", "JP Morgan"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 9, "percentage": 70 },
+      { "sector": "Finance / Banking", "firms": 2, "percentage": 18 },
+      { "sector": "Consulting", "firms": 1, "percentage": 8 },
+      { "sector": "Other", "firms": 1, "percentage": 4 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 20.0, "peakPackageCR": 1.60, "totalOffers": 480, "placementPercent": 88 },
+      { "year": 2022, "avgPackageLPA": 22.5, "peakPackageCR": 1.80, "totalOffers": 520, "placementPercent": 89 },
+      { "year": 2023, "avgPackageLPA": 25.0, "peakPackageCR": 1.95, "totalOffers": 560, "placementPercent": 90 },
+      { "year": 2024, "avgPackageLPA": 26.8, "peakPackageCR": 2.00, "totalOffers": 590, "placementPercent": 91 },
+      { "year": 2025, "avgPackageLPA": 28.4, "peakPackageCR": 2.10, "totalOffers": 620, "placementPercent": 92 }
+    ]
+  },
+  "bits-pilani": {
+    "collegeId": "bits-pilani",
+    "year": 2025,
+    "totalOffers": 890,
+    "companiesRegistered": 280,
+    "companiesOffered": 275,
+    "internationalOffers": 42,
+    "placementPercent": 89,
+    "avgPackageLPA": 22.0,
+    "medianPackageLPA": 16.5,
+    "peakPackageCR": 2.20,
+    "mbdPlacedPercent": 94.0,
+    "topRecruiters": ["Google", "Microsoft", "Uber", "Amazon", "Goldman Sachs", "McKinsey", "BCG", "Morgan Stanley", "Qualcomm", "Samsung", "Nvidia"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 8, "percentage": 55 },
+      { "sector": "Finance / Banking", "firms": 3, "percentage": 20 },
+      { "sector": "Consulting", "firms": 2, "percentage": 15 },
+      { "sector": "Core / Manufacturing", "firms": 1, "percentage": 7 },
+      { "sector": "Other", "firms": 1, "percentage": 3 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 16.0, "peakPackageCR": 1.60, "totalOffers": 680, "placementPercent": 84 },
+      { "year": 2022, "avgPackageLPA": 18.0, "peakPackageCR": 1.80, "totalOffers": 750, "placementPercent": 86 },
+      { "year": 2023, "avgPackageLPA": 19.5, "peakPackageCR": 1.95, "totalOffers": 800, "placementPercent": 87 },
+      { "year": 2024, "avgPackageLPA": 21.0, "peakPackageCR": 2.10, "totalOffers": 850, "placementPercent": 88 },
+      { "year": 2025, "avgPackageLPA": 22.0, "peakPackageCR": 2.20, "totalOffers": 890, "placementPercent": 89 }
+    ]
+  },
+  "nit-calicut": {
+    "collegeId": "nit-calicut",
+    "year": 2025,
+    "totalOffers": 840,
+    "companiesRegistered": 200,
+    "companiesOffered": 198,
+    "internationalOffers": 14,
+    "placementPercent": 87,
+    "avgPackageLPA": 15.8,
+    "medianPackageLPA": 11.5,
+    "peakPackageCR": 0.95,
+    "mbdPlacedPercent": 92.0,
+    "topRecruiters": ["Google", "Amazon", "Microsoft", "TCS", "Infosys", "Wipro", "Samsung", "Qualcomm", "Goldman Sachs", "Deloitte", "L&T"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 6, "percentage": 48 },
+      { "sector": "Finance / Banking", "firms": 2, "percentage": 14 },
+      { "sector": "Core / Manufacturing", "firms": 3, "percentage": 28 },
+      { "sector": "Consulting", "firms": 1, "percentage": 7 },
+      { "sector": "Other", "firms": 1, "percentage": 3 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 11.0, "peakPackageCR": 0.65, "totalOffers": 650, "placementPercent": 82 },
+      { "year": 2022, "avgPackageLPA": 12.5, "peakPackageCR": 0.72, "totalOffers": 700, "placementPercent": 84 },
+      { "year": 2023, "avgPackageLPA": 13.8, "peakPackageCR": 0.80, "totalOffers": 760, "placementPercent": 85 },
+      { "year": 2024, "avgPackageLPA": 14.8, "peakPackageCR": 0.88, "totalOffers": 800, "placementPercent": 86 },
+      { "year": 2025, "avgPackageLPA": 15.8, "peakPackageCR": 0.95, "totalOffers": 840, "placementPercent": 87 }
+    ]
+  },
+  "dtu-delhi": {
+    "collegeId": "dtu-delhi",
+    "year": 2025,
+    "totalOffers": 2100,
+    "companiesRegistered": 380,
+    "companiesOffered": 370,
+    "internationalOffers": 12,
+    "placementPercent": 78,
+    "avgPackageLPA": 12.5,
+    "medianPackageLPA": 8.2,
+    "peakPackageCR": 1.00,
+    "mbdPlacedPercent": 85.0,
+    "topRecruiters": ["Amazon", "Microsoft", "Google", "Samsung", "Paytm", "Zomato", "Flipkart", "Infosys", "TCS", "Wipro", "Goldman Sachs", "Deloitte"],
+    "sectorBreakdown": [
+      { "sector": "Product / Tech", "firms": 10, "percentage": 45 },
+      { "sector": "Finance / Banking", "firms": 3, "percentage": 15 },
+      { "sector": "Core / Manufacturing", "firms": 5, "percentage": 25 },
+      { "sector": "Consulting", "firms": 2, "percentage": 10 },
+      { "sector": "Other", "firms": 2, "percentage": 5 }
+    ],
+    "yearWiseTrend": [
+      { "year": 2021, "avgPackageLPA": 8.5, "peakPackageCR": 0.72, "totalOffers": 1600, "placementPercent": 72 },
+      { "year": 2022, "avgPackageLPA": 9.8, "peakPackageCR": 0.80, "totalOffers": 1750, "placementPercent": 74 },
+      { "year": 2023, "avgPackageLPA": 10.8, "peakPackageCR": 0.88, "totalOffers": 1900, "placementPercent": 76 },
+      { "year": 2024, "avgPackageLPA": 11.8, "peakPackageCR": 0.95, "totalOffers": 2000, "placementPercent": 77 },
+      { "year": 2025, "avgPackageLPA": 12.5, "peakPackageCR": 1.00, "totalOffers": 2100, "placementPercent": 78 }
+    ]
+  }
+}
