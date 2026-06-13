@@ -18,9 +18,11 @@ export function Header() {
         className="flex items-center gap-2 font-sans text-[20px] font-medium text-[#000000] dark:text-white"
         data-testid="link-home"
       >
-        <div className="w-6 h-6 bg-black dark:bg-white rounded-full flex items-center justify-center">
-          <div className="w-2 h-4 font-bold bg-white dark:bg-black rounded-full transform rotate-45"></div>
-        </div>
+        <img
+          src="/logos/logoos.png"
+          alt="CounselIQ Logo"
+          className="w-8 h-8 rounded-full object-cover border border-[#d1d5db] dark:border-zinc-800"
+        />
         CounselIQ
       </Link>
       <div className="hidden lg:flex items-center gap-8">

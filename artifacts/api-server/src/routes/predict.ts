@@ -22,16 +22,27 @@ router.get("/counsellings/:id/predict", (req, res) => {
     category = "OPEN",
     gender = "Gender-Neutral",
     homeState = "",
-    round = "6",
-    year = "2025",
+    round,
+    year,
   } = req.query;
 
   const jeeMain = jeeMainRank ? Number(jeeMainRank) : null;
   const jeeMainCat = jeeMainCategoryRank ? Number(jeeMainCategoryRank) : null;
   const jeeAdv = jeeAdvancedRank ? Number(jeeAdvancedRank) : null;
   const jeeAdvCat = jeeAdvancedCategoryRank ? Number(jeeAdvancedCategoryRank) : null;
-  const targetRound = Number(round);
-  const targetYear = Number(year);
+
+  // Resolve target year dynamically based on database contents
+  const counsellingCutoffs = cutoffs.filter((c) => c.counsellingId === counselling.id);
+  const availableYears = counsellingCutoffs.map(c => c.year);
+  const defaultYear = availableYears.length > 0 ? Math.max(...availableYears) : 2026;
+  const targetYear = year ? Number(year) : defaultYear;
+
+  // Resolve target round dynamically based on database contents for that year
+  const yearCutoffs = counsellingCutoffs.filter(c => c.year === targetYear);
+  const availableRounds = yearCutoffs.map(c => c.round);
+  const defaultRound = availableRounds.length > 0 ? Math.max(...availableRounds) : 6;
+  const targetRound = round ? Number(round) : defaultRound;
+
   const cat = String(category);
   const genderStr = String(gender);
   const homeStateStr = String(homeState).toLowerCase();
@@ -96,9 +107,8 @@ router.get("/counsellings/:id/predict", (req, res) => {
       if (isIIT) {
         if (cutoffQuota !== "AI") continue;
       } else {
-        if (cutoffQuota === "AI") continue;
-        if (isHomeState && cutoffQuota === "OS") continue;
-        if (!isHomeState && cutoffQuota === "HS") continue;
+        if (cutoffQuota === "HS" && !isHomeState) continue;
+        if (cutoffQuota === "OS" && isHomeState) continue;
       }
 
       const isFemaleOnly = cutoff.gender === "Female-only";

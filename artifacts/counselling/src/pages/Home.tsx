@@ -89,6 +89,35 @@ export function CollegeCard({ college }: { college: any }) {
 }
 
 export function CounsellingCard({ counselling }: { counselling: any }) {
+  const isJee = ["josaa", "csab", "jac-delhi", "jac-chandigarh"].includes(counselling.slug);
+
+  if (!isJee) {
+    return (
+      <div className="bg-white/60 dark:bg-zinc-900/40 rounded-2xl border border-[#24341d]/20 p-6 h-full flex flex-col relative select-none">
+        <div className="mb-4 opacity-60">
+          <AvatarLogo
+            src={counselling.logoUrl || `/logos/${counselling.slug}.png`}
+            alt={counselling.name}
+            fallback={counselling.name.charAt(0)}
+            size="sm"
+            rounded="full"
+          />
+        </div>
+        <h3 className="text-body-large mb-1 text-[#241f23]/60 dark:text-white/60">
+          {counselling.name}
+        </h3>
+        <p className="text-[10px] tracking-wider font-sans text-[#969696]/60 uppercase mb-4">
+          {counselling.type} · {counselling.level}
+        </p>
+        <div className="mt-auto pt-4 flex items-center justify-between border-t border-[#24341d]/10">
+          <span className="text-xs font-bold font-sans tracking-wider text-amber-600 dark:text-amber-500 bg-amber-50 dark:bg-amber-950/30 px-2.5 py-1 rounded-[4px]">
+            COMING SOON
+          </span>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <Link href={`/counsellings/${counselling.slug}`} className="block h-full">
       <div className="bg-white rounded-2xl border border-[#24341d]/50 p-6 hover:shadow-md transition-shadow h-full flex flex-col group relative">

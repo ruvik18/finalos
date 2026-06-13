@@ -44,13 +44,14 @@ const INDIAN_STATES = [
 const CATEGORIES = [
   "OPEN",
   "OBC-NCL",
-  "OBC-NCL-PWD",
+  "OPEN (PwD)",
+  "OBC-NCL (PwD)",
   "SC",
-  "SC-PWD",
+  "SC (PwD)",
   "ST",
-  "ST-PWD",
+  "ST (PwD)",
   "EWS",
-  "EWS-PWD",
+  "EWS (PwD)",
 ];
 const GENDERS = ["Male", "Female", "Other"];
 
@@ -211,6 +212,7 @@ export default function CounsellingPredict({
 }: {
   params: { slug: string };
 }) {
+  // All hooks must be called unconditionally (React Rules of Hooks)
   const [, navigate] = useLocation();
   const { data: counselling, isLoading } = useGetCounselling(params.slug);
 
@@ -233,9 +235,35 @@ export default function CounsellingPredict({
     noJeeAdvanced: false,
   });
   const [results, setResults] = useState<PredictResults | null>(null);
-  const [activeRound, setActiveRound] = useState(6);
+  const [activeRound, setActiveRound] = useState(1);
   const [isLoading2, setIsLoading2] = useState(false);
   const [error, setError] = useState("");
+
+  const isJee = ["josaa", "csab", "jac-delhi", "jac-chandigarh"].includes(params.slug);
+
+  if (!isJee) {
+    return (
+      <div className="bg-[#f8f4f0] min-h-[80vh] flex flex-col items-center justify-center px-4 py-20 text-center">
+        <div className="max-w-md w-full bg-white rounded-2xl border border-[#24341d]/50 p-8 hover:shadow-md transition-shadow">
+          <div className="w-16 h-16 rounded-full bg-amber-50 flex items-center justify-center mx-auto mb-6">
+            <span className="text-2xl">⏳</span>
+          </div>
+          <h1 className="text-3xl font-medium text-[#241f23] mb-4 tracking-tight">Coming Soon</h1>
+          <p className="text-[#969696] font-medium text-sm leading-relaxed mb-8">
+            Predictor is only available for JoSAA, CSAB, and JAC Delhi counsellings at this moment.
+            Other counsellings will be unlocked soon!
+          </p>
+          <Link
+            href="/"
+            className="w-full inline-flex items-center justify-center py-3 bg-[#d1beff] text-[#111111] hover:bg-[#352d33] hover:text-white border border-[#24341d] font-sans rounded-[4px] transition-colors gap-2 group font-medium"
+          >
+            <span>Back to Home</span>
+            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
   const toggleQuota = (key: string) => {
     setProfile((p) => ({
@@ -280,8 +308,9 @@ export default function CounsellingPredict({
       qs.set("homeState", profile.homeState);
       qs.set("round", String(activeRound));
 
+      const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || "http://localhost:3000";
       const resp = await fetch(
-        `/api/counsellings/${params.slug}/predict?${qs.toString()}`,
+        `${apiBaseUrl}/api/counsellings/${params.slug}/predict?${qs.toString()}`,
       );
       if (!resp.ok) throw new Error("Prediction failed");
       const data: PredictResults = await resp.json();
@@ -312,8 +341,9 @@ export default function CounsellingPredict({
       qs.set("gender", profile.gender === "Female" ? "Female" : "Male");
       qs.set("homeState", profile.homeState);
       qs.set("round", String(round));
+      const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || "http://localhost:3000";
       const resp = await fetch(
-        `/api/counsellings/${params.slug}/predict?${qs.toString()}`,
+        `${apiBaseUrl}/api/counsellings/${params.slug}/predict?${qs.toString()}`,
       );
       if (!resp.ok) throw new Error();
       const data: PredictResults = await resp.json();

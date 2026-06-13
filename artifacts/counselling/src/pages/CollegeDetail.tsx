@@ -48,7 +48,7 @@ const CATEGORIES = [
   "EWS-PWD",
 ];
 const GENDERS = ["Gender-Neutral", "Female-only"];
-const YEARS = [2025, 2024, 2023, 2022, 2021];
+const YEARS = [2026, 2025, 2024, 2023, 2022, 2021];
 const ROUNDS = [6, 5, 4, 3, 2, 1];
 
 export default function CollegeDetail({
@@ -58,8 +58,8 @@ export default function CollegeDetail({
 }) {
   const id = params.slug;
   const [activeTab, setActiveTab] = useState("PLACEMENTS");
-  const [cutoffYear, setCutoffYear] = useState(2025);
-  const [cutoffRound, setCutoffRound] = useState(6);
+  const [cutoffYear, setCutoffYear] = useState(2026);
+  const [cutoffRound, setCutoffRound] = useState(1);
   const [cutoffCategory, setCutoffCategory] = useState("OPEN");
   const { data: college, isLoading } = useGetCollege(id);
   const { data: placements } = useGetCollegePlacements(id);
@@ -372,7 +372,7 @@ export default function CollegeDetail({
                 <div className="bg-white rounded-xl border border-[#24341d] overflow-hidden">
                   <div className="p-4 border-b border-[#24341d] bg-[#f4f0ec]">
                     <span className="text-sm font-lable-base">
-                      Open Category · Round 6 · 2025
+                      Open Category · Round 1 · 2026
                     </span>
                   </div>
                   <div className="divide-y divide-[#24341d]/40">

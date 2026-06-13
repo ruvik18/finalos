@@ -13,11 +13,38 @@ export default function CounsellingDetail({
 }: {
   params: { slug: string };
 }) {
+  // Always call hooks unconditionally (React Rules of Hooks)
   const { data: counselling, isLoading: isCounsellingLoading } =
     useGetCounselling(params.slug);
   const { data: rounds, isLoading: isRoundsLoading } = useGetCounsellingRounds(
     params.slug,
   );
+
+  const isJee = ["josaa", "csab", "jac-delhi", "jac-chandigarh"].includes(params.slug);
+
+  if (!isJee) {
+    return (
+      <div className="bg-[#f8f4f0] min-h-[80vh] flex flex-col items-center justify-center px-4 py-20 text-center">
+        <div className="max-w-md w-full bg-white rounded-2xl border border-[#24341d]/50 p-8 hover:shadow-md transition-shadow">
+          <div className="w-16 h-16 rounded-full bg-amber-50 flex items-center justify-center mx-auto mb-6">
+            <span className="text-2xl">⏳</span>
+          </div>
+          <h1 className="text-3xl font-medium text-[#241f23] mb-4 tracking-tight">Coming Soon</h1>
+          <p className="text-[#969696] font-medium text-sm leading-relaxed mb-8">
+            We are currently focusing on JoSAA, CSAB, and JAC Delhi counsellings for JEE candidates.
+            This counselling section will be unlocked soon with precise cutoff ranks, placement metrics, and trends!
+          </p>
+          <Link
+            href="/"
+            className="w-full inline-flex items-center justify-center py-3 bg-[#d1beff] text-[#111111] hover:bg-[#352d33] hover:text-white border border-[#24341d] font-sans rounded-[4px] transition-colors gap-2 group font-medium"
+          >
+            <span>Back to Home</span>
+            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
   if (isCounsellingLoading) {
     return (
